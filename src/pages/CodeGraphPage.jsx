@@ -45,7 +45,8 @@ const CodeGraphPage = () => {
           graphData={data}
           nodeLabel={node => `${node.kind}: ${node.name}`}
           nodeColor={node => node.color}
-          nodeRelSize={node => node.size}
+          nodeVal={node => node.size || 1}
+          nodeRelSize={4}
           linkColor={() => 'rgba(255, 255, 255, 0.15)'}
           linkWidth={1}
           backgroundColor="#050814"
