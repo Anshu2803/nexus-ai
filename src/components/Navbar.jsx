@@ -24,6 +24,7 @@ const Navbar = () => {
         <div className="nav-links desktop-only">
           <Link to="/frameworks">Frameworks</Link>
           <Link to="/agents">Agents</Link>
+          <Link to="/graph">Code Graph</Link>
           <Link to="/capabilities">Capabilities</Link>
           <Link to="/docs">Docs</Link>
         </div>
